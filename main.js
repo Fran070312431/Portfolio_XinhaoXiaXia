@@ -151,10 +151,10 @@ const GAMES = [
     gddUrl: "docs/GDD_OverZhousands.pdf"
   },
   {
-    title:"Atrapa el Barquillo - Cooming Soon",
+    title:"Atrapa el Barquillo",
     genre:"Gestión de tiempo y Acción arcade",
     year:"2026",
-    comingSoon: true,
+    comingSoon: false,
     gameJam: true,
     desc:[
       ""
@@ -166,12 +166,12 @@ const GAMES = [
       ""
     ],
     tags:["Unity","3D"],
-    discColor:"#5b3800",
-    accentColor:"#b56700",
-    cover: "cover/",
-    discModel: "models/Cooming_soon.glb",
-    animModel: "models/Cooming_soon_anim.glb",
-    playUrl: "",
+    discColor:"#5b3200",
+    accentColor:"#b55b00",
+    cover: "cover/Atrapa_el_barquillo_cover.png",
+    discModel: "models/Atrapa_el_barquillo.glb",
+    animModel: "models/Atrapa_el_barquillo_anim.glb",
+    playUrl: "https://atrapaelbarquillo.itch.io/atrapa-el-barquillo",
     gddUrl: "docs/"
   },
   {
